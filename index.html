@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Rookie &amp; Pon's Christmas House</title>
+<meta name="description" content="Visit Rookie and Pon's Christmas house and hang your own ornament on the tree.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Rookie &amp; Pon's Christmas House</h1>
+  <p id="count">Loading the tree…</p>
+</header>
+<nav id="rooms" aria-label="Rooms"></nav>
+<main>
+  <div id="stage">
+    <div id="loading">Opening Rookie's house…</div>
+    <div id="locked" hidden></div>
+    <div id="tip" hidden></div>
+  </div>
+  <div id="bar">
+    <button id="hangBtn" class="primary">Hang an ornament</button>
+    <button id="mineBtn" hidden>Find mine</button>
+  </div>
+  <p id="hint"></p>
+</main>
+
+<dialog id="maker">
+  <form method="dialog" id="makerForm">
+    <h2>Your ornament</h2>
+    <div class="preview"><svg id="pv" viewBox="-20 -20 40 40"></svg></div>
+    <fieldset><legend>Shape</legend><div id="shapes" class="pick"></div></fieldset>
+    <fieldset><legend>Color</legend><div id="colors" class="pick"></div></fieldset>
+    <label>Name on the tag <input id="name" maxlength="12" autocomplete="off" placeholder="up to 12 letters"></label>
+    <p id="err" role="alert"></p>
+    <p class="small">Names are public and may appear in Rookie &amp; Pon videos. Please don't use your real full name.</p>
+    <div class="row"><button value="cancel" formnovalidate>Cancel</button><button id="pickSpot" class="primary" value="ok">Choose a spot →</button></div>
+  </form>
+</dialog>
+
+<footer><p id="mode"></p><p>Watch new episodes: @RookieAndPon on YouTube · TikTok · Instagram</p></footer>
+<script src="config.js"></script>
+<script src="filter.js"></script>
+<script src="store.js"></script>
+<script type="importmap">{"imports": {"three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js", "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+<script type="module" src="app3d.js"></script>
+</body>
+</html>
