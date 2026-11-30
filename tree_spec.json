@@ -1,15 +1,91 @@
 {
-  "_": "Indoor Christmas tree in Rookie's living room (house_world SPOTS tree_corner). Blender coordinates, metres, z up. The website and the Blender video set both build the tree from this file so ornament x,y,z match.",
-  "center": [1.35, 1.3],
-  "floor_z": 0.71,
-  "trunk": { "half": 0.09, "z1": 1.0, "color": "#6d4c2f" },
-  "tiers": [
-    { "z0": 0.95, "z1": 1.45, "half": 0.80, "color": "#2f6b3a" },
-    { "z0": 1.35, "z1": 1.85, "half": 0.66, "color": "#38783f" },
-    { "z0": 1.75, "z1": 2.25, "half": 0.52, "color": "#2f6b3a" },
-    { "z0": 2.15, "z1": 2.6,  "half": 0.38, "color": "#38783f" },
-    { "z0": 2.5,  "z1": 2.95, "half": 0.24, "color": "#2f6b3a" },
-    { "z0": 2.85, "z1": 3.25, "half": 0.12, "color": "#38783f" }
-  ],
-  "top_z": 3.25
+ "_": "Indoor Christmas tree in Rookie's living room (house_world SPOTS tree_corner). Same look as the ep1 yard pine (rp_tree/tree_set.py TIERS: 9 boxes, every other tier turned 45 deg, spire), scaled to 2.6 m. HOUSE units (Blender coords of house_world, metres, z up); the ep series renders the whole set x HOUSE_K (1.5), dolls real size. Website and Blender both build the tree from this file so ornament x,y,z match.",
+ "center": [
+  1.35,
+  1.3
+ ],
+ "floor_z": 0.71,
+ "stand": {
+  "half": 0.25,
+  "h": 0.3,
+  "color": "#c62828"
+ },
+ "trunk": {
+  "half": 0.09,
+  "z0": 0.71,
+  "z1": 1.172,
+  "color": "#6d4c2f"
+ },
+ "tiers": [
+  {
+   "z0": 1.172,
+   "z1": 1.485,
+   "half": 0.677,
+   "rot": 0,
+   "color": "#2f6b3a"
+  },
+  {
+   "z0": 1.402,
+   "z1": 1.714,
+   "half": 0.604,
+   "rot": 45,
+   "color": "#38783f"
+  },
+  {
+   "z0": 1.631,
+   "z1": 1.943,
+   "half": 0.531,
+   "rot": 0,
+   "color": "#275c32"
+  },
+  {
+   "z0": 1.86,
+   "z1": 2.172,
+   "half": 0.458,
+   "rot": 45,
+   "color": "#2f6b3a"
+  },
+  {
+   "z0": 2.089,
+   "z1": 2.401,
+   "half": 0.385,
+   "rot": 0,
+   "color": "#38783f"
+  },
+  {
+   "z0": 2.318,
+   "z1": 2.63,
+   "half": 0.312,
+   "rot": 45,
+   "color": "#275c32"
+  },
+  {
+   "z0": 2.547,
+   "z1": 2.859,
+   "half": 0.24,
+   "rot": 0,
+   "color": "#2f6b3a"
+  },
+  {
+   "z0": 2.776,
+   "z1": 3.089,
+   "half": 0.167,
+   "rot": 45,
+   "color": "#38783f"
+  },
+  {
+   "z0": 3.005,
+   "z1": 3.318,
+   "half": 0.094,
+   "rot": 0,
+   "color": "#275c32"
+  }
+ ],
+ "spire": {
+  "half": 0.043,
+  "z0": 3.182,
+  "z1": 3.46,
+  "color": "#2f6b3a"
+ },
+ "top_z": 3.46
 }

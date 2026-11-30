@@ -41,12 +41,13 @@ function box(halfX, halfY, z0, z1, color, rot = 0) {
   const c = spec.center; m.position.copy(B(c[0], c[1], (z0 + z1) / 2)); m.rotation.y = rot; return m;
 }
 function buildTree() {
-  const t = spec.trunk; treeGroup.add(box(t.half, t.half, spec.floor_z, t.z1, t.color));
-  spec.tiers.forEach((k, i) => {
-    for (const [h, rot] of [[k.half, 0], [k.half * 0.85, Math.PI / 4]]) {
-      const m = box(h, h, k.z0, k.z1, k.color, rot + (i % 2) * 0.2); treeGroup.add(m); treeMeshes.push(m);
-    }
-  });
+  // same look as the ep1 yard pine: one box per tier, every other tier turned 45 deg, spire on top (tree_spec.json)
+  const st = spec.stand, t = spec.trunk;
+  treeGroup.add(box(st.half, st.half, spec.floor_z, spec.floor_z + st.h, st.color));
+  treeGroup.add(box(t.half, t.half, t.z0, t.z1, t.color));
+  for (const k of [...spec.tiers, spec.spire]) {
+    const m = box(k.half, k.half, k.z0, k.z1, k.color, ((k.rot || 0) * Math.PI) / 180); treeGroup.add(m); treeMeshes.push(m);
+  }
 }
 
 // ---------------------------------------------------------------- decorations that each episode adds
